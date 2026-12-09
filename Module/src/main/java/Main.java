@@ -20,7 +20,7 @@ public class Main{
             long endTime = System.nanoTime();
 
             duration = ((endTime - startTime) / 1000000);  //divide by 1000000 to get milliseconds.
-            IO.println("calling f took "+duration+" milliseconds.\n");
+            //IO.println("calling f took "+duration+" milliseconds.\n");
             n=n+1;
         }
         System.out.println("end of runtime");
@@ -28,8 +28,13 @@ public class Main{
     }
 
     public static void main(String[] args) {
-        System.out.println(time(10));
         System.out.println(time(100));
+
+        System.out.println(time(500));
+        System.out.println(time(800));
+
+
+
         System.out.println(time(1000));
     }
 }
