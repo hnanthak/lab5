@@ -1,10 +1,11 @@
 public class Stack_list {
     String First;
     Stack_list Rest;
-    Stack_list list;
+    Stack_list list = null;
     public Stack_list(String First, Stack_list Rest){
         this.First=First;
         this.Rest=Rest;
+
     }
 
 
@@ -13,9 +14,9 @@ public class Stack_list {
          return new Stack_list(null,null);
     }
     // adds to stack
-    public Stack_list push(String string){
-        list= new Stack_list(string,list);
-        return list;
+    public void push(String string){
+        list = new Stack_list(string,list);
+
     }
     // removes and returns top element
     public String pop() {
@@ -35,9 +36,7 @@ public class Stack_list {
 
         if (list == null) {
             throw new IndexOutOfBoundsException();}
-        String first= list.First;
-        list=list.Rest;
-        return first;
+        return list.First;
     }
 
     //returns the number of elelemts
